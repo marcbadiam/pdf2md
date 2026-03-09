@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pdf2md"
+name = "pdf-to-md"
 version = "0.1.0b1"
 description = "Convert PDF files to Markdown using Google Gemini API"
 readme = "Readme.md"
